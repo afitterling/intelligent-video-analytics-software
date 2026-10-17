@@ -24,6 +24,7 @@ export default defineConfig({
       routes(defineRoutes) {
         return defineRoutes((route) => {
           route("/", "routes/_index.tsx", { index: true });
+          route("robots.txt", "routes/[robots.txt].tsx");
           route("devices", "routes/devices._index.tsx");
           route("devices/new", "routes/devices.new.tsx");
           route("devices/:id", "routes/devices.$id.tsx");
